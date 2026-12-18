@@ -5,9 +5,10 @@
 import HeroImage from "../images/home.jpg";
 import KitovuHospital from "../images/kitovu.jpg";
 import Preplan from "../images/preplan.jpg";
+import Masaka from "../images/masaka.png";
 
 const images = {
-  logo: null, // transparent PNG with white text (sits on the dark green header)
+  logo: Masaka, // transparent PNG with white text (sits on the dark green header)
   hero: HeroImage,
   about: KitovuHospital,
   preplan: Preplan,
