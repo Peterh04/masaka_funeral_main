@@ -1,0 +1,29 @@
+.contact-section {
+  background: var(--green);
+  color: #f7f2e8;
+  padding-block: clamp(64px, 8vw, 96px);
+}
+.contact-section__inner {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px 80px;
+  align-items: start;
+}
+.contact-section h2 {
+  color: #f7f2e8;
+  font-size: clamp(30px, 4.2vw, 42px);
+  margin-bottom: 16px;
+}
+.contact-section__lead {
+  color: var(--on-dark);
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+.contact-section__details {
+  color: var(--on-dark);
+}
+@media (max-width: 900px) {
+  .contact-section__inner {
+    grid-template-columns: 1fr;
+  }
+}

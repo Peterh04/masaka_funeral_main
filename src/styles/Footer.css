@@ -1,0 +1,28 @@
+.footer {
+  background: var(--green-deep);
+  color: var(--on-dark);
+  font-size: 14px;
+  padding-block: 36px;
+}
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer__tagline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--orange);
+}
+.footer a:hover {
+  color: #fff;
+}
+@media (max-width: 768px) {
+  .footer__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}

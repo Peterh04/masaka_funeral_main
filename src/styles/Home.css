@@ -1,0 +1,234 @@
+/* ---------- Hero ---------- */
+.hero {
+  background: var(--green);
+  color: #f7f2e8;
+  padding-block: clamp(48px, 9vw, 104px) clamp(64px, 10vw, 120px);
+  overflow: hidden;
+}
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+.hero__eyebrow {
+  color: var(--orange);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+.hero__title {
+  color: #f7f2e8;
+  font-size: clamp(38px, 6vw, 62px);
+  line-height: 1.08;
+  margin-bottom: 24px;
+}
+.hero__text {
+  font-size: clamp(17px, 2vw, 20px);
+  max-width: 470px;
+  color: #dfe8e2;
+  margin-bottom: 40px;
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.hero__copy > * {
+  animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.hero__copy > :nth-child(2) {
+  animation-delay: 0.12s;
+}
+.hero__copy > :nth-child(3) {
+  animation-delay: 0.26s;
+}
+.hero__copy > :nth-child(4) {
+  animation-delay: 0.4s;
+}
+.hero__media {
+  position: relative;
+}
+.hero__tag {
+  position: absolute;
+  left: -18px;
+  bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: var(--green);
+  border-radius: 16px;
+  padding: 16px 22px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+  animation: drift 6s ease-in-out infinite;
+}
+.hero__tag span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.hero__tag strong {
+  font: 600 22px var(--font-display);
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+}
+@keyframes drift {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ---------- Trust strip ---------- */
+.trust {
+  border-bottom: 1px solid var(--line);
+  padding-block: 30px;
+}
+.trust__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 44px;
+  list-style: none;
+  margin-block: 0;
+  font-weight: 600;
+  color: var(--green);
+}
+.trust__list li + li::before {
+  content: "\25C6";
+  color: var(--orange);
+  margin-right: 44px;
+}
+
+/* ---------- First steps ---------- */
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+.steps__item {
+  border-top: 2px solid var(--green);
+  padding-top: 22px;
+}
+.steps__number {
+  display: block;
+  font: 500 44px/1 var(--font-display);
+  color: var(--green);
+  margin-bottom: 14px;
+}
+.steps__item h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+.steps__item p {
+  color: var(--muted);
+}
+
+/* ---------- Services preview ---------- */
+.services-preview {
+  border-bottom: 1px solid var(--line);
+}
+
+/* ---------- Gallery, guides ---------- */
+.gallery,
+.guides {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* ---------- FAQ ---------- */
+.faq-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 48px 80px;
+  align-items: start;
+}
+
+/* ---------- Visit us ---------- */
+.visit {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 56px;
+  align-items: center;
+}
+.visit__copy .section-heading {
+  margin-bottom: 20px;
+}
+.visit__address {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+.visit__meta {
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.visit__copy .btn {
+  margin-top: 20px;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+  .gallery,
+  .guides {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .gallery > :last-child:nth-child(odd),
+  .guides > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .steps {
+    gap: 28px;
+  }
+}
+@media (max-width: 900px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .hero__media {
+    max-width: 560px;
+  }
+  .faq-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .visit {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+/* ---------- Phone ---------- */
+@media (max-width: 700px) {
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .gallery,
+  .guides {
+    grid-template-columns: 1fr;
+  }
+  .trust__list {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .trust__list li + li::before {
+    display: none;
+  }
+  .hero__tag {
+    left: 12px;
+    bottom: 16px;
+    padding: 12px 16px;
+  }
+  .hero__actions .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,27 @@
+.split__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.split__copy .section-heading {
+  margin-bottom: 24px;
+}
+.split__copy .section-heading__text {
+  font-size: 18px;
+}
+.split--image-first .split__media {
+  order: -1;
+}
+@media (max-width: 900px) {
+  .split__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .split--image-first .split__media {
+    order: 0;
+  }
+  .split__media {
+    order: -1;
+  }
+}

@@ -1,0 +1,23 @@
+.topbar {
+  background: var(--green-deep);
+  color: #f7f2e8;
+  font-size: 14px;
+  padding-block: 10px;
+}
+.topbar__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
+  justify-content: space-between;
+}
+.topbar a:hover {
+  color: var(--orange-hover);
+}
+@media (max-width: 768px) {
+  .topbar__address {
+    display: none;
+  }
+  .topbar__inner {
+    justify-content: center;
+  }
+}

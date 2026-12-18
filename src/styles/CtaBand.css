@@ -1,0 +1,38 @@
+.cta-band-wrap {
+  padding-top: clamp(24px, 4vw, 48px);
+}
+.cta-band {
+  background: var(--green);
+  color: #f7f2e8;
+  border-radius: 28px;
+  padding: clamp(32px, 6vw, 64px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.cta-band__copy {
+  max-width: 620px;
+}
+.cta-band__eyebrow {
+  color: var(--orange);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+.cta-band h2 {
+  color: #f7f2e8;
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 12px;
+}
+.cta-band p:last-child {
+  color: var(--on-dark);
+  font-size: 18px;
+}
+@media (max-width: 600px) {
+  .cta-band {
+    border-radius: 20px;
+  }
+}
