@@ -1,0 +1,7 @@
+.services-page {
+  padding-top: clamp(32px, 5vw, 56px);
+  padding-bottom: clamp(40px, 6vw, 64px);
+}
+.services-page__list {
+  border-bottom: 1px solid var(--line);
+}

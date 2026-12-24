@@ -1,0 +1,54 @@
+.page-banner--overlap {
+  padding-bottom: clamp(110px, 14vw, 160px);
+}
+.calc-section {
+  padding-bottom: clamp(64px, 9vw, 112px);
+}
+.calc {
+  position: relative;
+  margin-top: clamp(-100px, -8vw, -48px);
+  background: #fff;
+  border-radius: 28px;
+  box-shadow: 0 24px 50px rgba(18, 54, 43, 0.12);
+  padding: clamp(20px, 5vw, 56px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 48px;
+}
+.calc__summary {
+  align-self: start;
+  position: sticky;
+  top: 24px;
+}
+.calc__group {
+  font: 600 15px var(--font-body);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 36px 0 14px;
+}
+.calc__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.calc__tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+}
+@media (max-width: 900px) {
+  .calc {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    border-radius: 20px;
+  }
+  .calc__summary {
+    position: static;
+  }
+}
+@media (max-width: 480px) {
+  .calc__tiles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
