@@ -1,0 +1,58 @@
+.about-points {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+.about-point {
+  border-top: 3px solid var(--orange);
+  padding-top: 22px;
+}
+.about-point h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.about-point p {
+  color: var(--muted);
+}
+
+.team {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px 24px;
+}
+
+.values {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 24px;
+  font-weight: 600;
+  color: var(--green);
+}
+.values li::before {
+  content: "\25C6";
+  color: var(--orange);
+  margin-right: 12px;
+}
+
+@media (max-width: 1024px) {
+  .team {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 800px) {
+  .about-points {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+@media (max-width: 480px) {
+  .team {
+    gap: 24px 14px;
+  }
+  .values {
+    grid-template-columns: 1fr;
+  }
+}
